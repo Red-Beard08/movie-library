@@ -10,7 +10,7 @@ Each note stores a remote poster URL but never downloads image files. A missing 
 
 ## Custom lists
 
-The built-in Watchlist remains separate. Use the **Custom lists** field while adding or editing a title for collections such as `Family favorites`, `Date night`, or `World War II`. Movie Library saves each membership as a standard Markdown tag, for example `#movie-library/list/family-favorites`. This keeps lists portable, searchable, and visible in Obsidian's native tag tools. Type a new list name freely or reuse one shown beneath the field.
+The built-in Watchlist and Favorites remain separate from custom lists. Use **Manage lists** on the dashboard (or the **Movie Library: Manage movie lists** command) to create, rename, and remove lists such as `Family favorites`, `Date night`, or `World War II`. Assign titles with the **Lists** button on a movie card or the list checkboxes when adding or editing media. Movie Library stores each membership as a standard Markdown tag (for example `#movie-library/list/family-favorites`) and keeps exact list names in a `Movie Lists.md` registry note under the configured library root. Renaming updates the matching tag on every title; removing a list clears only that membership, never the movie notes. The tags remain portable, searchable, and visible in Obsidian's native tag tools.
 
 ## Optional Plex sync
 

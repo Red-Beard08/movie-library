@@ -22,3 +22,18 @@
   .movie-library-modal { max-height: calc(100dvh - 16px); }
   .movie-library-modal .modal-content { max-height: none; padding-bottom: calc(320px + env(safe-area-inset-bottom)); scroll-padding-bottom: 60vh; }
 }
+
+/* Custom list membership and management */
+.movie-library-list-choices { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
+.movie-library-list-choices > label { display: inline-flex; align-items: center; gap: 7px; min-height: 36px; }
+.movie-library-list-create { display: flex; flex-wrap: wrap; gap: 8px; margin-block: 12px 18px; }
+.movie-library-list-create input { flex: 1 1 220px; min-width: 0; }
+.movie-library-list-manager { display: grid; gap: 8px; }
+.movie-library-list-row { display: grid; grid-template-columns: minmax(0,1fr) auto auto; gap: 8px; align-items: center; padding-block: 8px; border-top: 1px solid var(--background-modifier-border); }
+.movie-library-list-row input { min-width: 0; }
+.movie-library-list-badge { background: color-mix(in srgb, var(--interactive-accent) 18%, var(--background-modifier-border)); }
+@media (max-width: 520px) {
+  .movie-library-list-row { grid-template-columns: minmax(0,1fr) auto; }
+  .movie-library-list-row input { grid-column: 1 / -1; }
+  .movie-library-list-choices > label { min-height: 44px; }
+}
